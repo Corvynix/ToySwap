@@ -1,0 +1,225 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "navigation": {
+    "home": "Home",
+    "browse": "Browse Toys",
+    "list": "List a Toy",
+    "swaps": "My Swaps",
+    "profile": "Profile",
+    "admin": "Admin",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "displayName": "Display Name",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "rememberMe": "Remember Me",
+    "signInWithGoogle": "Sign in with Google",
+    "signUpWithGoogle": "Sign up with Google",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "createAccount": "Create Account",
+    "checkEmail": "Check your email to confirm your account",
+    "termsAndPrivacy": "I agree to the Terms of Service and Privacy Policy"
+  },
+  "landing": {
+    "hero": {
+      "title": "Give Toys a Second Life",
+      "subtitle": "Swap toys with other families, reduce waste, and give children access to more play experiences. Join thousands of families making play sustainable.",
+      "ctaPrimary": "Start Swapping Today",
+      "ctaSecondary": "Browse Available Toys"
+    },
+    "impact": {
+      "toysSaved": "Toys Saved from Landfills",
+      "joinMovement": "Join the movement today!"
+    },
+    "howItWorks": {
+      "title": "How ToySwap Works",
+      "subtitle": "Simple steps to give your toys a new home and find amazing new ones for your children.",
+      "step1": {
+        "title": "List Your Toys",
+        "description": "Take photos and describe toys your children have outgrown. Set your preferences for what you'd like in return."
+      },
+      "step2": {
+        "title": "Find & Request",
+        "description": "Browse toys from other families in your area. Send swap requests for toys that interest you."
+      },
+      "step3": {
+        "title": "Swap & Enjoy",
+        "description": "Coordinate the swap with the other family. Meet up or arrange shipping, and watch your children enjoy their new toys!"
+      }
+    },
+    "benefits": {
+      "title": "Why Choose ToySwap?",
+      "subtitle": "More than just toy swapping - we're building a community that values sustainability and play.",
+      "ecoFriendly": {
+        "title": "Eco-Friendly",
+        "description": "Reduce waste by giving toys a second life instead of throwing them away."
+      },
+      "costEffective": {
+        "title": "Cost-Effective",
+        "description": "Get new toys for your children without spending money on expensive new items."
+      },
+      "community": {
+        "title": "Community",
+        "description": "Connect with other families in your area who share your values."
+      },
+      "variety": {
+        "title": "Variety",
+        "description": "Access a wide variety of toys that your children might not otherwise experience."
+      }
+    },
+    "cta": {
+      "title": "Ready to Start Swapping?",
+      "subtitle": "Join thousands of families already making play more sustainable and affordable.",
+      "button": "Get Started Free"
+    }
+  },
+  "feed": {
+    "title": "Browse Toys",
+    "searchPlaceholder": "Search toys...",
+    "allCategories": "All Categories",
+    "newestFirst": "Newest First",
+    "mostPopular": "Most Popular",
+    "noToysFound": "No toys found",
+    "adjustSearch": "Try adjusting your search criteria",
+    "firstToys": "Be the first to list a toy in your area!",
+    "listFirstToy": "List Your First Toy",
+    "featured": "Featured",
+    "premium": "Premium",
+    "likes": "likes",
+    "views": "views"
+  },
+  "toy": {
+    "title": "Toy Details",
+    "category": "Category",
+    "age": "Age",
+    "condition": "Condition",
+    "brand": "Brand",
+    "description": "Description",
+    "tags": "Tags",
+    "requestSwap": "Request Swap",
+    "comments": "Comments",
+    "addComment": "Add a comment...",
+    "addCommentButton": "Add Comment",
+    "swapRequest": "Request Swap",
+    "swapMessage": "Tell the owner why you'd like to swap for this toy...",
+    "sendRequest": "Send Request",
+    "notFound": "Toy not found",
+    "backToBrowse": "Back to Browse Toys"
+  },
+  "listing": {
+    "title": "List a New Toy",
+    "toyTitle": "Toy Title",
+    "toyTitlePlaceholder": "e.g., Wooden Building Blocks Set",
+    "description": "Description",
+    "descriptionPlaceholder": "Describe the toy, its condition, and why someone would want to swap for it...",
+    "category": "Category",
+    "selectCategory": "Select a category",
+    "ageRange": "Age Range",
+    "selectAgeRange": "Select age range",
+    "condition": "Condition",
+    "selectCondition": "Select condition",
+    "brand": "Brand (Optional)",
+    "brandPlaceholder": "e.g., LEGO, Fisher-Price",
+    "tags": "Tags (Optional)",
+    "tagsPlaceholder": "educational, wooden, battery-powered (comma separated)",
+    "location": "Location",
+    "city": "City",
+    "state": "State",
+    "country": "Country",
+    "photos": "Photos (Optional)",
+    "photosNote": "Upload up to 5 photos. Images will be automatically compressed.",
+    "creatingListing": "Creating Listing...",
+    "createListing": "Create Listing"
+  },
+  "profile": {
+    "title": "My Profile",
+    "welcomeBack": "Welcome back, {{name}}!",
+    "memberSince": "Member since: {{date}}",
+    "toysListed": "Toys listed: {{count}}",
+    "swapsCompleted": "Swaps completed: {{count}}",
+    "editProfile": "Edit Profile",
+    "myToys": "My Toys",
+    "listNewToy": "List New Toy",
+    "noToysListed": "No toys listed yet",
+    "startListing": "Start by listing your first toy!",
+    "listFirstToy": "List Your First Toy",
+    "swapRequests": "Swap Requests",
+    "viewAll": "View All",
+    "noSwapRequests": "No swap requests yet",
+    "swapRequestsDescription": "When someone requests to swap for your toys, you'll see them here.",
+    "wantsToSwap": "wants to swap for",
+    "accept": "Accept",
+    "reject": "Reject",
+    "markComplete": "Mark Complete"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "welcomeBack": "Welcome back, {{name}}",
+    "totalUsers": "Total Users",
+    "active24h": "Active (24h)",
+    "newSignups7d": "New Signups (7d)",
+    "totalToys": "Total Toys",
+    "swaps30d": "Swaps (30d)",
+    "toysSaved": "Toys Saved",
+    "activeAds": "Active Ads",
+    "adRevenue": "Ad Revenue",
+    "userManagement": "User Management",
+    "userManagementDesc": "Manage users, roles, and permissions",
+    "toyModeration": "Toy Moderation",
+    "toyModerationDesc": "Review and moderate toy listings",
+    "swapManagement": "Swap Management",
+    "swapManagementDesc": "Monitor and manage swap requests",
+    "adManagement": "Ad Management",
+    "adManagementDesc": "Create and manage advertisements",
+    "analytics": "Analytics",
+    "analyticsDesc": "View detailed analytics and reports",
+    "security": "Security",
+    "securityDesc": "Monitor security and rate limiting",
+    "recentActivity": "Recent Activity",
+    "recentActivityDesc": "Recent activity will be displayed here",
+    "accessDenied": "Access Denied",
+    "noPermission": "You don't have permission to access the admin dashboard."
+  },
+  "footer": {
+    "tagline": "Making play sustainable, one swap at a time.",
+    "platform": "Platform",
+    "aboutUs": "About Us",
+    "support": "Support",
+    "helpCenter": "Help Center",
+    "contactUs": "Contact Us",
+    "safetyGuidelines": "Safety Guidelines",
+    "legal": "Legal",
+    "termsOfService": "Terms of Service",
+    "privacyPolicy": "Privacy Policy",
+    "cookiePolicy": "Cookie Policy",
+    "copyright": "© 2024 ToySwap. All rights reserved."
+  }
+}

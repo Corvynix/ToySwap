@@ -1,0 +1,225 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "success": "نجح",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "view": "عرض",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "close": "إغلاق",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "browse": "تصفح الألعاب",
+    "list": "إضافة لعبة",
+    "swaps": "تبادلاتي",
+    "profile": "الملف الشخصي",
+    "admin": "الإدارة",
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "signOut": "تسجيل الخروج"
+  },
+  "auth": {
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "displayName": "الاسم المعروض",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "rememberMe": "تذكرني",
+    "signInWithGoogle": "تسجيل الدخول عبر جوجل",
+    "signUpWithGoogle": "إنشاء حساب عبر جوجل",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "dontHaveAccount": "ليس لديك حساب؟",
+    "createAccount": "إنشاء حساب",
+    "checkEmail": "تحقق من بريدك الإلكتروني لتأكيد حسابك",
+    "termsAndPrivacy": "أوافق على شروط الخدمة وسياسة الخصوصية"
+  },
+  "landing": {
+    "hero": {
+      "title": "امنح الألعاب حياة ثانية",
+      "subtitle": "تبادل الألعاب مع العائلات الأخرى، قلل النفايات، وامنح الأطفال إمكانية الوصول إلى تجارب لعب أكثر. انضم إلى آلاف العائلات التي تجعل اللعب مستداماً.",
+      "ctaPrimary": "ابدأ التبادل اليوم",
+      "ctaSecondary": "تصفح الألعاب المتاحة"
+    },
+    "impact": {
+      "toysSaved": "ألعاب تم إنقاذها من مكبات النفايات",
+      "joinMovement": "انضم إلى الحركة اليوم!"
+    },
+    "howItWorks": {
+      "title": "كيف يعمل ToySwap",
+      "subtitle": "خطوات بسيطة لمنح ألعابك منزلاً جديداً والعثور على ألعاب رائعة جديدة لأطفالك.",
+      "step1": {
+        "title": "أضف ألعابك",
+        "description": "التقط صوراً ووصف الألعاب التي تجاوزها أطفالك. حدد تفضيلاتك لما تريد الحصول عليه في المقابل."
+      },
+      "step2": {
+        "title": "ابحث واطلب",
+        "description": "تصفح الألعاب من العائلات الأخرى في منطقتك. أرسل طلبات التبادل للألعاب التي تهمك."
+      },
+      "step3": {
+        "title": "تبادل واستمتع",
+        "description": "تنسق التبادل مع العائلة الأخرى. التقوا أو رتبوا الشحن، وشاهدوا أطفالكم يستمتعون بألعابهم الجديدة!"
+      }
+    },
+    "benefits": {
+      "title": "لماذا تختار ToySwap؟",
+      "subtitle": "أكثر من مجرد تبادل ألعاب - نحن نبني مجتمعاً يقدر الاستدامة واللعب.",
+      "ecoFriendly": {
+        "title": "صديق للبيئة",
+        "description": "قلل النفايات بإعطاء الألعاب حياة ثانية بدلاً من رميها."
+      },
+      "costEffective": {
+        "title": "اقتصادي",
+        "description": "احصل على ألعاب جديدة لأطفالك دون إنفاق المال على عناصر جديدة باهظة الثمن."
+      },
+      "community": {
+        "title": "مجتمع",
+        "description": "تواصل مع العائلات الأخرى في منطقتك التي تشاركك قيمك."
+      },
+      "variety": {
+        "title": "تنوع",
+        "description": "احصل على مجموعة واسعة من الألعاب التي قد لا يتعرض لها أطفالك بطريقة أخرى."
+      }
+    },
+    "cta": {
+      "title": "مستعد لبدء التبادل؟",
+      "subtitle": "انضم إلى آلاف العائلات التي تجعل اللعب أكثر استدامة وبأسعار معقولة.",
+      "button": "ابدأ مجاناً"
+    }
+  },
+  "feed": {
+    "title": "تصفح الألعاب",
+    "searchPlaceholder": "ابحث عن ألعاب...",
+    "allCategories": "جميع الفئات",
+    "newestFirst": "الأحدث أولاً",
+    "mostPopular": "الأكثر شعبية",
+    "noToysFound": "لم يتم العثور على ألعاب",
+    "adjustSearch": "حاول تعديل معايير البحث",
+    "firstToys": "كن أول من يضيف لعبة في منطقتك!",
+    "listFirstToy": "أضف لعبتك الأولى",
+    "featured": "مميز",
+    "premium": "مميز",
+    "likes": "إعجابات",
+    "views": "مشاهدات"
+  },
+  "toy": {
+    "title": "تفاصيل اللعبة",
+    "category": "الفئة",
+    "age": "العمر",
+    "condition": "الحالة",
+    "brand": "العلامة التجارية",
+    "description": "الوصف",
+    "tags": "العلامات",
+    "requestSwap": "طلب تبادل",
+    "comments": "التعليقات",
+    "addComment": "أضف تعليقاً...",
+    "addCommentButton": "أضف تعليق",
+    "swapRequest": "طلب تبادل",
+    "swapMessage": "أخبر المالك لماذا تريد التبادل لهذه اللعبة...",
+    "sendRequest": "إرسال الطلب",
+    "notFound": "اللعبة غير موجودة",
+    "backToBrowse": "العودة إلى تصفح الألعاب"
+  },
+  "listing": {
+    "title": "إضافة لعبة جديدة",
+    "toyTitle": "عنوان اللعبة",
+    "toyTitlePlaceholder": "مثال: مجموعة مكعبات خشبية",
+    "description": "الوصف",
+    "descriptionPlaceholder": "صف اللعبة وحالتها ولماذا يريد شخص ما التبادل لها...",
+    "category": "الفئة",
+    "selectCategory": "اختر فئة",
+    "ageRange": "الفئة العمرية",
+    "selectAgeRange": "اختر الفئة العمرية",
+    "condition": "الحالة",
+    "selectCondition": "اختر الحالة",
+    "brand": "العلامة التجارية (اختياري)",
+    "brandPlaceholder": "مثال: LEGO، Fisher-Price",
+    "tags": "العلامات (اختياري)",
+    "tagsPlaceholder": "تعليمي، خشبي، يعمل بالبطارية (مفصولة بفواصل)",
+    "location": "الموقع",
+    "city": "المدينة",
+    "state": "الولاية",
+    "country": "البلد",
+    "photos": "الصور (اختياري)",
+    "photosNote": "ارفع حتى 5 صور. سيتم ضغط الصور تلقائياً.",
+    "creatingListing": "جاري إنشاء الإعلان...",
+    "createListing": "إنشاء الإعلان"
+  },
+  "profile": {
+    "title": "ملفي الشخصي",
+    "welcomeBack": "مرحباً بعودتك، {{name}}!",
+    "memberSince": "عضو منذ: {{date}}",
+    "toysListed": "الألعاب المضافة: {{count}}",
+    "swapsCompleted": "التبادلات المكتملة: {{count}}",
+    "editProfile": "تعديل الملف الشخصي",
+    "myToys": "ألعابي",
+    "listNewToy": "إضافة لعبة جديدة",
+    "noToysListed": "لم يتم إضافة ألعاب بعد",
+    "startListing": "ابدأ بإضافة لعبتك الأولى!",
+    "listFirstToy": "أضف لعبتك الأولى",
+    "swapRequests": "طلبات التبادل",
+    "viewAll": "عرض الكل",
+    "noSwapRequests": "لا توجد طلبات تبادل بعد",
+    "swapRequestsDescription": "عندما يطلب شخص ما التبادل لألعابك، ستظهر هنا.",
+    "wantsToSwap": "يريد التبادل لـ",
+    "accept": "قبول",
+    "reject": "رفض",
+    "markComplete": "وضع علامة مكتمل"
+  },
+  "admin": {
+    "title": "لوحة الإدارة",
+    "welcomeBack": "مرحباً بعودتك، {{name}}",
+    "totalUsers": "إجمالي المستخدمين",
+    "active24h": "نشط (24 ساعة)",
+    "newSignups7d": "مشتركين جدد (7 أيام)",
+    "totalToys": "إجمالي الألعاب",
+    "swaps30d": "تبادلات (30 يوم)",
+    "toysSaved": "ألعاب تم إنقاذها",
+    "activeAds": "إعلانات نشطة",
+    "adRevenue": "إيرادات الإعلانات",
+    "userManagement": "إدارة المستخدمين",
+    "userManagementDesc": "إدارة المستخدمين والأدوار والصلاحيات",
+    "toyModeration": "إشراف الألعاب",
+    "toyModerationDesc": "مراجعة وإشراف إعلانات الألعاب",
+    "swapManagement": "إدارة التبادلات",
+    "swapManagementDesc": "مراقبة وإدارة طلبات التبادل",
+    "adManagement": "إدارة الإعلانات",
+    "adManagementDesc": "إنشاء وإدارة الإعلانات",
+    "analytics": "التحليلات",
+    "analyticsDesc": "عرض التحليلات والتقارير التفصيلية",
+    "security": "الأمان",
+    "securityDesc": "مراقبة الأمان وحدود المعدل",
+    "recentActivity": "النشاط الأخير",
+    "recentActivityDesc": "سيتم عرض النشاط الأخير هنا",
+    "accessDenied": "الوصول مرفوض",
+    "noPermission": "ليس لديك صلاحية للوصول إلى لوحة الإدارة."
+  },
+  "footer": {
+    "tagline": "جعل اللعب مستداماً، تبادل واحد في كل مرة.",
+    "platform": "المنصة",
+    "aboutUs": "من نحن",
+    "support": "الدعم",
+    "helpCenter": "مركز المساعدة",
+    "contactUs": "اتصل بنا",
+    "safetyGuidelines": "إرشادات السلامة",
+    "legal": "قانوني",
+    "termsOfService": "شروط الخدمة",
+    "privacyPolicy": "سياسة الخصوصية",
+    "cookiePolicy": "سياسة ملفات تعريف الارتباط",
+    "copyright": "© 2024 ToySwap. جميع الحقوق محفوظة."
+  }
+}
