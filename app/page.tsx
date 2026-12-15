@@ -67,8 +67,7 @@ export default function LandingPage() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto"
             >
-              Swap toys with other families, reduce waste, and give children access to more play experiences. 
-              Join thousands of families making play sustainable.
+              Swap toys with other families, reduce waste, and give children access to more play experiences.
             </motion.p>
 
             <motion.div
@@ -136,7 +135,7 @@ export default function LandingPage() {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">1. List Your Toys</h3>
               <p className="text-gray-600">
-                Take photos and describe toys your children have outgrown. Set your preferences for what you'd like in return.
+                Take photos and describe toys your children have outgrown. Set your preferences for what you&apos;d like in return.
               </p>
             </motion.div>
 
@@ -181,7 +180,7 @@ export default function LandingPage() {
               Why Choose ToySwap?
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              More than just toy swapping - we're building a community that values sustainability and play.
+              More than just toy swapping - we&apos;re building a community that values sustainability and play.
             </p>
           </div>
 
@@ -236,7 +235,7 @@ export default function LandingPage() {
             Ready to Start Swapping?
           </h2>
           <p className="text-xl text-indigo-100 mb-8 max-w-2xl mx-auto">
-            Join thousands of families already making play more sustainable and affordable.
+            Give your toys a second life and find something new for your family.
           </p>
           <Link
             href="/auth/sign-up"
@@ -250,7 +249,7 @@ export default function LandingPage() {
       {/* Footer */}
       <footer className="bg-gray-900 text-white py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-3 gap-8">
             <div>
               <div className="flex items-center mb-4">
                 <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
@@ -259,40 +258,32 @@ export default function LandingPage() {
                 <span className="ml-2 text-xl font-bold">ToySwap</span>
               </div>
               <p className="text-gray-400">
-                Making play sustainable, one swap at a time.
+                Making play sustainable, one swap at a time. Open source under the MIT license.
               </p>
             </div>
-            
+
             <div>
               <h3 className="text-lg font-semibold mb-4">Platform</h3>
               <ul className="space-y-2 text-gray-400">
                 <li><Link href="/feed" className="hover:text-white">Browse Toys</Link></li>
                 <li><Link href="/toys/new" className="hover:text-white">List a Toy</Link></li>
-                <li><Link href="/about" className="hover:text-white">About Us</Link></li>
+                <li><Link href="/auth/sign-up" className="hover:text-white">Create an Account</Link></li>
               </ul>
             </div>
-            
+
             <div>
-              <h3 className="text-lg font-semibold mb-4">Support</h3>
+              <h3 className="text-lg font-semibold mb-4">Project</h3>
               <ul className="space-y-2 text-gray-400">
-                <li><Link href="/help" className="hover:text-white">Help Center</Link></li>
-                <li><Link href="/contact" className="hover:text-white">Contact Us</Link></li>
-                <li><Link href="/safety" className="hover:text-white">Safety Guidelines</Link></li>
-              </ul>
-            </div>
-            
-            <div>
-              <h3 className="text-lg font-semibold mb-4">Legal</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li><Link href="/terms" className="hover:text-white">Terms of Service</Link></li>
-                <li><Link href="/privacy" className="hover:text-white">Privacy Policy</Link></li>
-                <li><Link href="/cookies" className="hover:text-white">Cookie Policy</Link></li>
+                <li><a href="https://github.com/Corvynix/ToySwap" className="hover:text-white">Source Code</a></li>
+                <li><a href="https://github.com/Corvynix/ToySwap/blob/main/CONTRIBUTING.md" className="hover:text-white">Contributing</a></li>
+                <li><a href="https://github.com/Corvynix/ToySwap/issues" className="hover:text-white">Report an Issue</a></li>
+                <li><a href="https://github.com/Corvynix/ToySwap/blob/main/LICENSE" className="hover:text-white">MIT License</a></li>
               </ul>
             </div>
           </div>
-          
+
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 ToySwap. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} ToySwap contributors</p>
           </div>
         </div>
       </footer>

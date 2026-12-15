@@ -14,7 +14,7 @@ interface Toy {
   description: string
   category: string
   images: string[]
-  location: any
+  location: Record<string, unknown> | null
   age_range: string
   condition: string
   brand: string

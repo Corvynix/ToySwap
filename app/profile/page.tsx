@@ -168,12 +168,6 @@ export default function ProfilePage() {
                 <div>Swaps completed: {swaps.filter(s => s.status === 'completed').length}</div>
               </div>
 
-              <Link
-                href="/profile/edit"
-                className="mt-4 block w-full text-center bg-indigo-600 text-white py-2 px-4 rounded-md hover:bg-indigo-700 transition-colors"
-              >
-                Edit Profile
-              </Link>
             </div>
           </div>
 
@@ -249,12 +243,6 @@ export default function ProfilePage() {
                         >
                           View
                         </Link>
-                        <Link
-                          href={`/toys/${toy.id}/edit`}
-                          className="text-gray-600 hover:text-gray-700 text-sm font-medium"
-                        >
-                          Edit
-                        </Link>
                       </div>
                     </div>
                   ))}
@@ -266,19 +254,13 @@ export default function ProfilePage() {
             <div className="bg-white rounded-lg shadow-sm p-6">
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-xl font-semibold text-gray-900">Swap Requests</h2>
-                <Link
-                  href="/swaps"
-                  className="text-indigo-600 hover:text-indigo-700 text-sm font-medium"
-                >
-                  View All
-                </Link>
               </div>
 
               {swaps.length === 0 ? (
                 <div className="text-center py-8">
                   <div className="text-4xl mb-4">🤝</div>
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">No swap requests yet</h3>
-                  <p className="text-gray-600">When someone requests to swap for your toys, you'll see them here.</p>
+                  <p className="text-gray-600">When someone requests to swap for your toys, you&apos;ll see them here.</p>
                 </div>
               ) : (
                 <div className="space-y-4">
@@ -324,7 +306,7 @@ export default function ProfilePage() {
                           </div>
                           
                           {swap.message && (
-                            <p className="text-sm text-gray-600 mb-3">"{swap.message}"</p>
+                            <p className="text-sm text-gray-600 mb-3">&quot;{swap.message}&quot;</p>
                           )}
                           
                           <div className="flex items-center justify-between">

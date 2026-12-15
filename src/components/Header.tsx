@@ -47,18 +47,6 @@ export default function Header() {
                 List a Toy
               </Link>
             )}
-            {user && (
-              <Link
-                href="/swaps"
-                className={`px-3 py-2 rounded-md text-sm font-medium ${
-                  isActive('/swaps') 
-                    ? 'text-indigo-600 bg-indigo-50' 
-                    : 'text-gray-700 hover:text-gray-900'
-                }`}
-              >
-                My Swaps
-              </Link>
-            )}
             {profile?.role === 'admin' && (
               <Link
                 href="/admin"

@@ -16,7 +16,13 @@ const supabase = createClient(supabaseUrl, supabaseServiceKey)
 
 async function createAdminUser() {
   const email = process.env.FIRST_ADMIN_EMAIL || 'admin@toyswap.com'
-  const password = process.env.FIRST_ADMIN_PASSWORD || 'admin123456'
+  const password = process.env.FIRST_ADMIN_PASSWORD
+
+  if (!password) {
+    console.error('FIRST_ADMIN_PASSWORD is required (min 6 characters).')
+    process.exit(1)
+  }
+
   const displayName = process.env.FIRST_ADMIN_NAME || 'Admin User'
 
   try {
@@ -55,7 +61,6 @@ async function createAdminUser() {
 
     console.log('✅ Admin user created successfully!')
     console.log('Email:', email)
-    console.log('Password:', password)
     console.log('User ID:', authData.user.id)
     console.log('')
     console.log('You can now sign in to the admin dashboard at /admin')

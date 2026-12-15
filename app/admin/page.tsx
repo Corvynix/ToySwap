@@ -94,7 +94,7 @@ export default function AdminDashboard() {
         .select('spent_daily')
         .eq('active', true)
 
-      const adRevenue = adsData?.reduce((sum, ad) => sum + (ad.spent_daily || 0), 0) || 0
+      const adRevenue = adsData?.reduce((sum: number, ad: { spent_daily: number | null }) => sum + (ad.spent_daily || 0), 0) || 0
 
       setStats({
         totalUsers: totalUsers || 0,
@@ -120,7 +120,7 @@ export default function AdminDashboard() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="text-center">
             <h1 className="text-2xl font-bold text-gray-900 mb-4">Access Denied</h1>
-            <p className="text-gray-600">You don't have permission to access the admin dashboard.</p>
+            <p className="text-gray-600">You don&apos;t have permission to access the admin dashboard.</p>
           </div>
         </div>
       </div>
@@ -270,60 +270,6 @@ export default function AdminDashboard() {
             </Link>
           </div>
 
-          <div className="bg-white rounded-lg shadow-sm p-6">
-            <h3 className="text-lg font-semibold text-gray-900 mb-4">Toy Moderation</h3>
-            <p className="text-gray-600 mb-4">Review and moderate toy listings</p>
-            <Link
-              href="/admin/toys"
-              className="inline-flex items-center text-indigo-600 hover:text-indigo-700 font-medium"
-            >
-              Moderate Toys →
-            </Link>
-          </div>
-
-          <div className="bg-white rounded-lg shadow-sm p-6">
-            <h3 className="text-lg font-semibold text-gray-900 mb-4">Swap Management</h3>
-            <p className="text-gray-600 mb-4">Monitor and manage swap requests</p>
-            <Link
-              href="/admin/swaps"
-              className="inline-flex items-center text-indigo-600 hover:text-indigo-700 font-medium"
-            >
-              Manage Swaps →
-            </Link>
-          </div>
-
-          <div className="bg-white rounded-lg shadow-sm p-6">
-            <h3 className="text-lg font-semibold text-gray-900 mb-4">Ad Management</h3>
-            <p className="text-gray-600 mb-4">Create and manage advertisements</p>
-            <Link
-              href="/admin/ads"
-              className="inline-flex items-center text-indigo-600 hover:text-indigo-700 font-medium"
-            >
-              Manage Ads →
-            </Link>
-          </div>
-
-          <div className="bg-white rounded-lg shadow-sm p-6">
-            <h3 className="text-lg font-semibold text-gray-900 mb-4">Analytics</h3>
-            <p className="text-gray-600 mb-4">View detailed analytics and reports</p>
-            <Link
-              href="/admin/analytics"
-              className="inline-flex items-center text-indigo-600 hover:text-indigo-700 font-medium"
-            >
-              View Analytics →
-            </Link>
-          </div>
-
-          <div className="bg-white rounded-lg shadow-sm p-6">
-            <h3 className="text-lg font-semibold text-gray-900 mb-4">Security</h3>
-            <p className="text-gray-600 mb-4">Monitor security and rate limiting</p>
-            <Link
-              href="/admin/security"
-              className="inline-flex items-center text-indigo-600 hover:text-indigo-700 font-medium"
-            >
-              Security Dashboard →
-            </Link>
-          </div>
         </div>
 
         {/* Recent Activity */}

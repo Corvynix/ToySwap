@@ -6,7 +6,6 @@ import { AuthContext } from '@/components/auth/AuthProvider'
 import { useContext } from 'react'
 import Header from '@/components/Header'
 import { useRouter } from 'next/navigation'
-import imageCompression from 'browser-image-compression'
 
 const categories = [
   'Building & Construction',
@@ -112,6 +111,10 @@ export default function NewToyPage() {
       const file = images[i]
       
       try {
+        // Loaded on demand: the library touches `location` at import time, which
+        // breaks server-side prerendering of this page.
+        const { default: imageCompression } = await import('browser-image-compression')
+
         // Compress image
         const compressedFile = await imageCompression(file, {
           maxSizeMB: 1,
@@ -197,8 +200,8 @@ export default function NewToyPage() {
       }
 
       router.push('/profile')
-    } catch (err: any) {
-      setError(err.message || 'Failed to create toy listing')
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to create toy listing')
     } finally {
       setLoading(false)
     }

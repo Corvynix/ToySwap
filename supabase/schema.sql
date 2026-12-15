@@ -374,25 +374,6 @@ INSERT INTO impact_counter (metric_name, count_value) VALUES ('toys_saved', 0);
 -- Sample users (these will be created when auth.users are inserted)
 -- Note: In production, use the seed_admin.js script to create the first admin
 
--- Sample toys (will be inserted after users are created)
-INSERT INTO toys (owner_id, title, description, category, images, location, age_range, condition, brand, tags) VALUES
--- These will be updated with actual user IDs after users are created
-(gen_random_uuid(), 'Wooden Building Blocks Set', 'Classic wooden building blocks in various shapes and colors. Perfect for creative play and learning.', 'Building & Construction', '["https://example.com/block1.jpg", "https://example.com/block2.jpg"]', '{"city": "New York", "state": "NY", "country": "US"}', '2-6 years', 'excellent', 'Melissa & Doug', ARRAY['wooden', 'blocks', 'educational']),
-(gen_random_uuid(), 'Remote Control Car', 'Fast remote control car with LED lights. Great condition, includes controller and charging cable.', 'Vehicles & Transportation', '["https://example.com/car1.jpg"]', '{"city": "Los Angeles", "state": "CA", "country": "US"}', '5-12 years', 'good', 'Hot Wheels', ARRAY['remote control', 'car', 'battery']),
-(gen_random_uuid(), 'Art Supplies Kit', 'Complete art set with crayons, markers, colored pencils, and sketchbook. Barely used.', 'Arts & Crafts', '["https://example.com/art1.jpg", "https://example.com/art2.jpg"]', '{"city": "Chicago", "state": "IL", "country": "US"}', '4-10 years', 'excellent', 'Crayola', ARRAY['art', 'crayons', 'creative']),
-(gen_random_uuid(), 'Puzzle Game Collection', 'Set of 5 jigsaw puzzles ranging from 50-200 pieces. All pieces included.', 'Puzzles & Games', '["https://example.com/puzzle1.jpg"]', '{"city": "Houston", "state": "TX", "country": "US"}', '3-8 years', 'good', 'Ravensburger', ARRAY['puzzle', 'jigsaw', 'educational']),
-(gen_random_uuid(), 'Musical Instruments Set', 'Mini keyboard, tambourine, and maracas. Perfect for introducing music to kids.', 'Musical Toys', '["https://example.com/music1.jpg"]', '{"city": "Phoenix", "state": "AZ", "country": "US"}', '2-6 years', 'excellent', 'Fisher-Price', ARRAY['music', 'instruments', 'sound']),
-(gen_random_uuid(), 'Science Experiment Kit', 'Chemistry set with safe experiments for kids. Includes goggles and instruction manual.', 'Science & Learning', '["https://example.com/science1.jpg"]', '{"city": "Philadelphia", "state": "PA", "country": "US"}', '6-12 years', 'excellent', 'National Geographic', ARRAY['science', 'experiment', 'learning']),
-(gen_random_uuid(), 'Dollhouse with Furniture', 'Three-story dollhouse with furniture and accessories. Some wear but still very playable.', 'Dolls & Accessories', '["https://example.com/dollhouse1.jpg"]', '{"city": "San Antonio", "state": "TX", "country": "US"}', '3-8 years', 'fair', 'KidKraft', ARRAY['dollhouse', 'furniture', 'pretend play']),
-(gen_random_uuid(), 'Outdoor Sports Set', 'Soccer ball, basketball, and jump rope. Great for active play.', 'Sports & Outdoor', '["https://example.com/sports1.jpg"]', '{"city": "San Diego", "state": "CA", "country": "US"}', '4-12 years', 'good', 'Wilson', ARRAY['sports', 'outdoor', 'active']),
-(gen_random_uuid(), 'Board Game Collection', 'Monopoly, Scrabble, and Uno. All games complete with instructions.', 'Board Games', '["https://example.com/board1.jpg"]', '{"city": "Dallas", "state": "TX", "country": "US"}', '6+ years', 'excellent', 'Hasbro', ARRAY['board games', 'family', 'strategy']),
-(gen_random_uuid(), 'LEGO Creator Set', 'LEGO Creator 3-in-1 building set. Can build a house, car, or boat.', 'Building & Construction', '["https://example.com/lego1.jpg"]', '{"city": "San Jose", "state": "CA", "country": "US"}', '6-12 years', 'excellent', 'LEGO', ARRAY['lego', 'building', 'creative']);
-
--- Sample ads
-INSERT INTO ads (title, image_url, url, target_countries, target_categories) VALUES
-('Educational Toys Sale', 'https://example.com/ad1.jpg', 'https://ko-fi.com/s/educational-toys', ARRAY['US', 'CA'], ARRAY['Building & Construction', 'Science & Learning']),
-('Art Supplies Discount', 'https://example.com/ad2.jpg', 'https://ko-fi.com/s/art-supplies', ARRAY['US'], ARRAY['Arts & Crafts']);
-
 -- Grant necessary permissions
 GRANT USAGE ON SCHEMA public TO anon, authenticated;
 GRANT ALL ON ALL TABLES IN SCHEMA public TO anon, authenticated;
